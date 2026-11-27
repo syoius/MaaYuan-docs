@@ -8,7 +8,7 @@
 
 ### 下载哪个安装包
 
-- 完整版命名规则：`MaaYuan-版本-平台-架构.zip`（如 `MaaYuan-*-win-x64.zip`），其他为零部件。
+- 完整版命名规则：`MaaYuan-平台_架构-版本.zip`（如 `MaaYuan-win_x64-*.zip`），其他为零部件。
 - 具体下载详细操作请参阅考[新手教学](https://maayuan.top/Started/Install.html#download-channels)。
 
 ### **文件下载速度慢**
