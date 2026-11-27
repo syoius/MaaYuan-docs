@@ -101,7 +101,7 @@ export default defineConfig({
 
   transformPageData({ frontmatter }) {
     if (!showYechengEvent && frontmatter.layout === "home" && Array.isArray(frontmatter.hero?.actions)) {
-      frontmatter.hero.actions = frontmatter.hero.actions.filter(action => action.link !== yechengEventLink);
+      frontmatter.hero.actions = frontmatter.hero.actions.filter(action => action.link !== `.${yechengEventLink}.md`);
     }
   },
 

@@ -6,19 +6,19 @@
 
 | 你想做什么 / 遇到了什么问题 | 查看说明 |
 | --- | --- |
-| 多个模拟器同时刷活动 | [多开操作与总控台](/Features/MultiInstance#多开操作) |
-| 不知道问题出在哪里 | [常见问题与排查步骤](/FAQ/01-general-issues) |
-| 连接不上模拟器、ADB 报错 | [连接问题](/FAQ/04-connection-issues) |
-| 任务不执行、卡住或反复点击 | [任务运行问题](/FAQ/05-runtime-issues) |
-| 如何更新、切换公测版 | [更新设置与版本区别](/Started/ConnectionAndUpdate#更新设置) |
+| 多个模拟器同时刷活动 | [多开操作与总控台](../Features/MultiInstance.md#多开操作) |
+| 不知道问题出在哪里 | [常见问题与排查步骤](../FAQ/01-general-issues.md) |
+| 连接不上模拟器、ADB 报错 | [连接问题](../FAQ/04-connection-issues.md) |
+| 任务不执行、卡住或反复点击 | [任务运行问题](../FAQ/05-runtime-issues.md) |
+| 如何更新、切换公测版 | [更新设置与版本区别](../Started/ConnectionAndUpdate.md#更新设置) |
 
 ::: tip 第一次使用 MaaYuan？
-先按 [新手教程](/Started/BeforeStart) 完成安装与连接，再添加活动任务。
+先按 [新手教程](../Started/BeforeStart.md) 完成安装与连接，再添加活动任务。
 :::
 
 ## 找不到活动任务？
 
-先查看 [更新设置](/Started/ConnectionAndUpdate#更新设置) 和顶部版本提示中的活动更新说明，再按以下步骤添加任务：
+先查看 [更新设置](../Started/ConnectionAndUpdate.md#更新设置) 和顶部版本提示中的活动更新说明，再按以下步骤添加任务：
 
 1. 在任务列表中找到“添加任务”。
 2. 搜索“邺城之战”，选中所需任务并添加。
@@ -26,4 +26,4 @@
 
 ## 仍然无法解决？
 
-请按 [反馈方式](/Manual/Feedback) 提供问题现象、已尝试的方法、电脑系统、MaaYuan 与模拟器版本，并附上完整截图和日志，方便排查。
+请按 [反馈方式](../Manual/Feedback.md) 提供问题现象、已尝试的方法、电脑系统、MaaYuan 与模拟器版本，并附上完整截图和日志，方便排查。

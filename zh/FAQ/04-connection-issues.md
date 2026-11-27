@@ -169,7 +169,6 @@ adb server version不匹配
   - 注意终端内均为英文符号
   - win+R，输入cmd，回车打开终端
   - 先输入`D:`/`E:`/`F:`，回车，切换到MaaYuan所在的盘。例如在D盘，则输入`D:`，回车
-  - ![https://docimg2.docs.qq.com/image/AgAABTTp4UWJHEwtrRdCJbAApElzBVcY.png?w=636&h=273](https://docimg2.docs.qq.com/image/AgAABTTp4UWJHEwtrRdCJbAApElzBVcY.png?w=636&h=273)
 
   切换成功后，输入以下内容：
 

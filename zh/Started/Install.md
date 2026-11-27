@@ -75,5 +75,5 @@
 
 安装完成后，请继续阅读：
 
-- [首次启动](./FirstLaunch)
-- [连接与更新](./ConnectionAndUpdate)
+- [首次启动](./FirstLaunch.md)
+- [连接与更新](./ConnectionAndUpdate.md)

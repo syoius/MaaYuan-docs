@@ -12,13 +12,13 @@ hero:
   actions:
     - theme: brand
       text: 邺城之战
-      link: /Activity/YechengzhizhanV3
+      link: ./Activity/YechengzhizhanV3.md
     - theme: brand
       text: 开始使用
       link: '#quick-start-popup'
     - theme: alt
       text: 开发手册
-      link: /Developer/0.0-MaaYuan零基础开发指南
+      link: ./Developer/0.0-MaaYuan零基础开发指南.md
 
 features:
   []
