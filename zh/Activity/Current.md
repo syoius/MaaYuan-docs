@@ -1,8 +1,18 @@
 # 当前活动<Badge type="warning" text="任务" />
 
+<script setup>
+import { useData } from 'vitepress'
+
+const { theme } = useData()
+</script>
+
+<div v-if="theme.showYechengEvent">
+
 ::: tip 活动置顶：邺城之战 V3
 参加邺城之战，请先查看 [活动帮助](/Activity/YechengzhizhanV3)，可直接跳转多开操作、常见问题和连接排查。
 :::
+
+</div>
 
 ::: info
 本文仅展示当前活动任务介绍、反馈的问题和解决方案。

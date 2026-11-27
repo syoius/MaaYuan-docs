@@ -1,16 +1,17 @@
 <script setup lang="ts">
 import { ref, onMounted, nextTick } from 'vue'
-import { useRouter, withBase } from 'vitepress'
+import { useData, useRouter, withBase } from 'vitepress'
 import BaseModal from './BaseModal.vue'
 
 const router = useRouter()
+const { theme } = useData()
 
 const isVisible = ref(false)
 const showQuickStart = ref(false)
 const dialogTitle = ref<HTMLElement | null>(null)
 
 async function show() {
-  showQuickStart.value = false
+  showQuickStart.value = !theme.value.showYechengEvent
   isVisible.value = true
   await nextTick()
   dialogTitle.value?.focus()
