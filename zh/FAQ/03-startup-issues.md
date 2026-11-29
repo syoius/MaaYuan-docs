@@ -2,12 +2,13 @@
 
 ## 报错信息：MFA遇到了问题...
 
-请看[常见问题](https://docs.qq.com/aio/DS1BMQmpiQkdOb1RT?p=lhxkpB2LdGdOmS3gQyArmB#rhyUl9GUKymFPSB4b6128k)。
+- 复制或截图错误信息，询问[deepseek](https://www.deepseek.com/)（或其他AI软件）来解决
 
 ## 报错信息：无法加载DLL
 
 - 确保在解压后的原文件夹内运行`MaaYuan.exe`（非快捷方式，勿拖至桌面）；
-- 请看[常见问题](https://docs.qq.com/aio/DS1BMQmpiQkdOb1RT?p=lhxkpB2LdGdOmS3gQyArmB#rhyUl9GUKymFPSB4b6128k)。
+
+- 复制或截图错误信息，询问[deepseek](https://www.deepseek.com/)（或其他AI软件）来解决
 
 ## 报错信息：此应用无法在你的电脑上运行
 

@@ -14,6 +14,18 @@
       "more": false
     },
     {
+      "icon": "🧰",
+      "text": "鸢鸢相抱工具站",
+      "href": "https://hub.maayuan.com/",
+      "external": true,
+      "author": {
+        "name": "YuanHub",
+        "color": "#FFF9E8",
+        "background": "#AA834B"
+      },
+      "more": false
+    },
+    {
       "icon": "🚀",
       "text": "biubiu免费加速代号鸢",
       "href": "https://www.biubiu001.com/?cfrom=maayuan",

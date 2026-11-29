@@ -1,8 +1,18 @@
 # 当前活动<Badge type="warning" text="任务" />
 
+<script setup>
+import { useData } from 'vitepress'
+
+const { theme } = useData()
+</script>
+
+<div v-if="theme.showYechengEvent">
+
 ::: tip 活动置顶：邺城之战 V3
-参加邺城之战，请先查看 [活动帮助](/Activity/YechengzhizhanV3)，可直接跳转多开操作、常见问题和连接排查。
+参加邺城之战，请先查看 [活动帮助](./YechengzhizhanV3.md)，可直接跳转多开操作、常见问题和连接排查。
 :::
+
+</div>
 
 ::: info
 本文仅展示当前活动任务介绍、反馈的问题和解决方案。
@@ -17,8 +27,8 @@
 
 ### 麻圆不听指挥怎么办？
 
-- 先看 [常见问题](../FAQ/01-general-issues)。
-- 如果活动未收录，可按 [反馈方式](../Manual/Feedback) 的方式提交反馈。
+- 先看 [常见问题](../FAQ/01-general-issues.md)。
+- 如果活动未收录，可按 [反馈方式](../Manual/Feedback.md) 的方式提交反馈。
 
 ### 活动任务在哪
 

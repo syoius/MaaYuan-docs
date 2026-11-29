@@ -5,6 +5,8 @@ import { navPopoverData } from "./shared/navPopover.mjs";
 import { head } from "./config/head";
 import { heroRandomImagesPlugin } from "./plugins/heroRandomImages.mjs";
 
+const showYechengEvent = false;
+const yechengEventLink = "/Activity/YechengzhizhanV3";
 const announcementMarkdownRenderer = await createMarkdownRenderer(process.cwd());
 const announcementNavMenuItems = createAnnouncementNavMenuItems(content =>
   announcementMarkdownRenderer.render(content)
@@ -97,13 +99,19 @@ export default defineConfig({
   lastUpdated: true,
   ignoreDeadLinks: true,
 
+  transformPageData({ frontmatter }) {
+    if (!showYechengEvent && frontmatter.layout === "home" && Array.isArray(frontmatter.hero?.actions)) {
+      frontmatter.hero.actions = frontmatter.hero.actions.filter(action => action.link !== `.${yechengEventLink}.md`);
+    }
+  },
+
   locales: {
     root: {
       label: "简体中文",
       lang: "zh-CN",
       themeConfig: {
         nav: [
-          { text: '邺城之战', link: '/Activity/YechengzhizhanV3' },
+          ...(showYechengEvent ? [{ text: "邺城之战", link: yechengEventLink }] : []),
           {
             component: "NavPopoverBadge",
             props: { ...navPopoverData, link: "/Started/ConnectionAndUpdate#更新设置" },
@@ -163,7 +171,7 @@ export default defineConfig({
             },
           ],
           "/": [
-            { text: "邺城之战 V3", link: "/Activity/YechengzhizhanV3" },
+            ...(showYechengEvent ? [{ text: "邺城之战 V3", link: yechengEventLink }] : []),
             {
               text: "快速开始",
               items: [
@@ -243,6 +251,7 @@ export default defineConfig({
   },
 
   themeConfig: {
+    showYechengEvent,
     search: {
       provider: "local",
       options: {
