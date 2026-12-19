@@ -1,15 +1,15 @@
 # 当前活动<Badge type="warning" text="任务" />
 
 <script setup>
-import { useData } from 'vitepress'
+import { useData, withBase } from 'vitepress'
 
 const { theme } = useData()
 </script>
 
-<div v-if="theme.showYechengEvent">
+<div v-if="theme.featuredEvent">
 
-::: tip 活动置顶：邺城之战 V3
-参加邺城之战，请先查看 [活动帮助](./YechengzhizhanV3.md)，可直接跳转多开操作、常见问题和连接排查。
+::: tip 置顶活动
+参加<span v-text="theme.featuredEvent.text"></span>，请先查看<a :href="withBase(theme.featuredEvent.link)">活动帮助</a>，可直接跳转多开操作、常见问题和连接排查。
 :::
 
 </div>
@@ -43,5 +43,5 @@ const { theme } = useData()
 
 | 活动名     | 版本提示       |
 | ---------- | -------------- |
-| 暂无 |  |
+| [杳杳重楼行](./YaoyaoChonglouXing.md) | 公测版 `v2.5.1-beta.1` |
 

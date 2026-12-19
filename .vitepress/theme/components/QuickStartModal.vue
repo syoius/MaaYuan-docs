@@ -11,7 +11,7 @@ const showQuickStart = ref(false)
 const dialogTitle = ref<HTMLElement | null>(null)
 
 async function show() {
-  showQuickStart.value = !theme.value.showYechengEvent
+  showQuickStart.value = !theme.value.featuredEvent
   isVisible.value = true
   await nextTick()
   dialogTitle.value?.focus()
@@ -70,19 +70,19 @@ onMounted(() => {
           :class="showQuickStart ? 'qs-tag' : 'qs-title'"
           tabindex="-1"
         >
-          {{ showQuickStart ? '快速开始' : '邺城之战 V3' }}
+          {{ showQuickStart ? '快速开始' : theme.featuredEvent?.text }}
         </h2>
         <p class="qs-subtitle">
-          {{ showQuickStart ? '欢迎使用MaaYuan，请选择您的需求' : '这次是来使用邺城之战 V3 吗？' }}
+          {{ showQuickStart ? '欢迎使用MaaYuan，请选择您的需求' : `这次是来使用「${theme.featuredEvent?.text}」吗？` }}
         </p>
         <div class="qs-actions">
-          <template v-if="!showQuickStart">
+          <template v-if="!showQuickStart && theme.featuredEvent">
             <a
               class="qs-btn qs-btn-primary"
-              :href="withBase('/Activity/YechengzhizhanV3')"
+              :href="withBase(theme.featuredEvent.link)"
               @click="dismiss"
             >
-              <span class="qs-btn-title">是，查看 V3</span>
+              <span class="qs-btn-title">是，查看指南</span>
               <span class="qs-btn-desc">多开与常见问题</span>
             </a>
             <button class="qs-btn qs-btn-outline" @click="continueQuickStart">
@@ -240,5 +240,15 @@ onMounted(() => {
 .qs-btn-desc {
   font-size: 12px;
   opacity: 0.75;
+}
+
+@media (max-width: 375px) {
+  .qs-body {
+    padding-inline: 16px;
+  }
+
+  .qs-btn {
+    padding-inline: 8px;
+  }
 }
 </style>
