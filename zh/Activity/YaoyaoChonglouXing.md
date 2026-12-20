@@ -24,6 +24,8 @@
 
 ::: tip 内置更新慢怎么办？
 如果使用 GitHub 渠道下载很慢，可以尝试开启网络代理（科学上网）后重试，也可以在「更新设置」里将更新渠道切换为 [Mirror酱](../FAQ/02-installation-issues.md#mirror酱是什么)（付费）。
+
+没有代理 or Mirror酱：放弃内置更新，网盘下载解压新版本。具体查看 [下载与安装](../Started/Install.md#download-channels)
 :::
 
 确认版本支持活动后，按以下步骤添加任务：
