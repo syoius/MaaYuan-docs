@@ -471,6 +471,7 @@ onMounted(() => {
 }
 
 .smart-download__filename strong {
+  color: var(--vp-c-red-1);
   font-weight: 700;
 }
 
