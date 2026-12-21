@@ -1,5 +1,9 @@
 # 杳杳重楼行
 
+::: danger 版本要求
+请下载<span style="color: var(--vp-c-red-1)">公测版 v2.5.1-beta.1</span> 及之后版本。[前往下载](../Started/Install.md#download-channels)
+:::
+
 参加杳杳重楼行时，按遇到的问题直接查看对应说明。
 
 ## 常用帮助
