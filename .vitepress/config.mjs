@@ -5,8 +5,12 @@ import { navPopoverData } from "./shared/navPopover.mjs";
 import { head } from "./config/head";
 import { heroRandomImagesPlugin } from "./plugins/heroRandomImages.mjs";
 
-const showYechengEvent = false;
-const yechengEventLink = "/Activity/YechengzhizhanV3";
+// 无置顶活动时设为 null，快速开始会直接显示下载和新手教程。
+const featuredEvent = {
+  text: "杳杳重楼行",
+  link: "/Activity/YaoyaoChonglouXing",
+};
+const featuredEventItems = featuredEvent ? [featuredEvent] : [];
 const announcementMarkdownRenderer = await createMarkdownRenderer(process.cwd());
 const announcementNavMenuItems = createAnnouncementNavMenuItems(content =>
   announcementMarkdownRenderer.render(content)
@@ -100,8 +104,8 @@ export default defineConfig({
   ignoreDeadLinks: true,
 
   transformPageData({ frontmatter }) {
-    if (!showYechengEvent && frontmatter.layout === "home" && Array.isArray(frontmatter.hero?.actions)) {
-      frontmatter.hero.actions = frontmatter.hero.actions.filter(action => action.link !== `.${yechengEventLink}.md`);
+    if (featuredEvent && frontmatter.layout === "home" && Array.isArray(frontmatter.hero?.actions)) {
+      frontmatter.hero.actions.unshift({ theme: "brand", ...featuredEvent });
     }
   },
 
@@ -111,7 +115,7 @@ export default defineConfig({
       lang: "zh-CN",
       themeConfig: {
         nav: [
-          ...(showYechengEvent ? [{ text: "邺城之战", link: yechengEventLink }] : []),
+          ...featuredEventItems,
           {
             component: "NavPopoverBadge",
             props: { ...navPopoverData, link: "/Started/ConnectionAndUpdate#更新设置" },
@@ -171,7 +175,7 @@ export default defineConfig({
             },
           ],
           "/": [
-            ...(showYechengEvent ? [{ text: "邺城之战 V3", link: yechengEventLink }] : []),
+            ...featuredEventItems,
             {
               text: "快速开始",
               items: [
@@ -251,7 +255,7 @@ export default defineConfig({
   },
 
   themeConfig: {
-    showYechengEvent,
+    featuredEvent,
     search: {
       provider: "local",
       options: {

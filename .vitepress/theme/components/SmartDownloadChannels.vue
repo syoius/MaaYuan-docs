@@ -16,7 +16,6 @@ interface DownloadRecommendation {
   hint: string
   filename?: string
   tone: 'brand' | 'warning' | 'danger' | 'neutral'
-  versionNote?: string
   docLink?: { label: string; url: string }
 }
 
@@ -168,7 +167,6 @@ const recommendation = computed<DownloadRecommendation>(() => {
       hint: '进入任一网盘后，优先选择以下完整安装包：',
       filename: buildArtifactFilename(detectedPlatform.value, detectedArch.value),
       tone: 'brand',
-      versionNote: '推荐下载公测版的最新发布包',
       docLink: { label: '版本区别', url: '/Started/ConnectionAndUpdate#版本区别' },
     }
   }
@@ -204,7 +202,6 @@ const recommendation = computed<DownloadRecommendation>(() => {
       hint: '进入任一网盘后，优先选择以下完整安装包；若你的 Mac 是 Intel 处理器，则当前暂不支持。',
       filename: buildArtifactFilename('macos', 'arm64'),
       tone: 'brand',
-      versionNote: '推荐下载公测版的最新发布包',
       docLink: { label: '版本区别', url: '/Started/ConnectionAndUpdate#版本区别' },
     }
   }
@@ -352,9 +349,9 @@ onMounted(() => {
       <p v-if="recommendation.filename" class="smart-download__filename">
         <code>{{ artifactFilenameParts.before }}<strong>{{ artifactFilenameParts.version }}</strong>{{ artifactFilenameParts.after }}</code>
       </p>
-      <p v-if="recommendation.versionNote" class="smart-download__version-note">
-        {{ recommendation.versionNote }}，查看
-        <a v-if="recommendation.docLink" :href="recommendation.docLink.url">{{ recommendation.docLink.label }}</a>
+      <p v-if="recommendation.docLink" class="smart-download__version-note">
+        推荐下载<strong>公测版</strong>的最新发布包，查看
+        <a :href="recommendation.docLink.url">{{ recommendation.docLink.label }}</a>
       </p>
     </div>
 
@@ -470,7 +467,9 @@ onMounted(() => {
   word-break: break-all;
 }
 
-.smart-download__filename strong {
+.smart-download__filename strong,
+.smart-download__version-note strong {
+  color: var(--vp-c-red-1);
   font-weight: 700;
 }
 
